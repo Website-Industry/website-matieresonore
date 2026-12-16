@@ -94,6 +94,14 @@ export const registre: EntreePage[] = [
     extrait: "Deux sources de souffle dans une chaîne numérique : le niveau d'enregistrement et la résolution en bits. On bouge les curseurs, on voit le bruit apparaître.",
     tags: ['son numérique', 'technique'],
   },
+  {
+    slug: 'amen-break-strudel',
+    type: ['blog'],
+    titre: "L'Amen break : six secondes de batterie pour apprendre Strudel",
+    date: '2026-11-29',
+    extrait: 'Quatre mesures de batterie de 1969, devenues le sample le plus utilisé de l\'histoire : 36 exemples de live coding à ouvrir dans Strudel en un clic.',
+    tags: ['live coding', 'son numérique', 'histoire'],
+  },
 ]
 
 export function listerParType(type: TypePage): EntreePage[] {
