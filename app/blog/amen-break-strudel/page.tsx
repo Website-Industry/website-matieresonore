@@ -71,6 +71,21 @@ export default function AmenBreakStrudelPage() {
           <p>
             En 1969, The Winstons sortent un 45 tours, « Color Him Father ». Sur la face B se trouve un instrumental, « Amen, Brother ». Au milieu du morceau, tout s&apos;arrête sauf la batterie : Gregory Coleman joue seul pendant quatre mesures, environ six secondes. À l&apos;époque, personne n&apos;y fait attention.
           </p>
+          <figure className="my-8">
+            <div className="relative aspect-video overflow-hidden rounded-[14px] bg-[var(--bg-dark)] shadow-sm">
+              <iframe
+                className="absolute inset-0 h-full w-full"
+                src="https://www.youtube-nocookie.com/embed/GxZuq57_bYM?start=86"
+                title="The Winstons, « Amen, Brother » (1969)"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                loading="lazy"
+              />
+            </div>
+            <figcaption className="mt-2 text-sm text-[var(--text-muted)]">
+              The Winstons, « Amen, Brother » (1969). La vidéo démarre au break, à 1:26.
+            </figcaption>
+          </figure>
           <p>
             Vingt ans plus tard, les producteurs hip-hop trouvent ces quatre mesures sur des compilations de breaks. Au début des années 90, la scène britannique s&apos;en empare : elle les accélère, les découpe, les pitche et les retourne. La jungle et la drum&apos;n&apos;bass sont en grande partie nées de ce geste. Aujourd&apos;hui, l&apos;Amen break passe pour le sample le plus utilisé de l&apos;histoire. Coleman, lui, n&apos;a jamais touché de droits dessus.
           </p>
