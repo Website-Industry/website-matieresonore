@@ -24,6 +24,25 @@ function enLigne(texte: string, dejaLiees: Set<string>): ReactNode[] {
   })
 }
 
+// Vidéo YouTube intégrée (sans cookies tant qu'on ne lance pas la lecture)
+function VideoYouTube({ src, titre, legende }: { src: string; titre: string; legende: string }) {
+  return (
+    <figure className="my-8">
+      <div className="relative aspect-video overflow-hidden rounded-[14px] bg-[var(--bg-dark)] shadow-sm">
+        <iframe
+          className="absolute inset-0 h-full w-full"
+          src={src}
+          title={titre}
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          loading="lazy"
+        />
+      </div>
+      <figcaption className="mt-2 text-sm text-[var(--text-muted)]">{legende}</figcaption>
+    </figure>
+  )
+}
+
 function Partie({ numero, partie }: { numero: number; partie: (typeof parties)[number] }) {
   const dejaLiees = new Set<string>()
   return (
@@ -71,26 +90,25 @@ export default function AmenBreakStrudelPage() {
           <p>
             En 1969, The Winstons sortent un 45 tours, « Color Him Father ». Sur la face B se trouve un instrumental, « Amen, Brother ». Au milieu du morceau, tout s&apos;arrête sauf la batterie : Gregory Coleman joue seul pendant quatre mesures, environ six secondes. À l&apos;époque, personne n&apos;y fait attention.
           </p>
-          <figure className="my-8">
-            <div className="relative aspect-video overflow-hidden rounded-[14px] bg-[var(--bg-dark)] shadow-sm">
-              <iframe
-                className="absolute inset-0 h-full w-full"
-                src="https://www.youtube-nocookie.com/embed/GxZuq57_bYM?start=86"
-                title="The Winstons, « Amen, Brother » (1969)"
-                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-                loading="lazy"
-              />
-            </div>
-            <figcaption className="mt-2 text-sm text-[var(--text-muted)]">
-              The Winstons, « Amen, Brother » (1969). La vidéo démarre au break, à 1:26.
-            </figcaption>
-          </figure>
+          <VideoYouTube
+            src="https://www.youtube-nocookie.com/embed/GxZuq57_bYM?start=86"
+            titre="The Winstons, « Amen, Brother » (1969)"
+            legende="The Winstons, « Amen, Brother » (1969). La vidéo démarre au break, à 1:26."
+          />
           <p>
             Vingt ans plus tard, les producteurs hip-hop trouvent ces quatre mesures sur des compilations de breaks. Au début des années 90, la scène britannique s&apos;en empare : elle les accélère, les découpe, les pitche et les retourne. La jungle et la drum&apos;n&apos;bass sont en grande partie nées de ce geste. Aujourd&apos;hui, l&apos;Amen break passe pour le sample le plus utilisé de l&apos;histoire. Coleman, lui, n&apos;a jamais touché de droits dessus.
           </p>
+          <VideoYouTube
+            src="https://www.youtube-nocookie.com/embed/46gspanRNAQ?playlist=TMZi25Pq3T8,7VfWmeBo0vs,jyJU2136ym4"
+            titre="Quatre morceaux qui samplent l'Amen break"
+            legende="Quatre usages parmi des milliers, du hip-hop au rock en passant par la jungle : Mantronix, « King of the Beats » (1988), N.W.A, « Straight Outta Compton » (1988), Shy FX & UK Apachi, « Original Nuttah » (1994), et Oasis, « D'You Know What I Mean? » (1997)."
+          />
           <p>
-            Tout ce que ces producteurs faisaient avec des samplers, on peut le faire en quelques lignes de code. Cet article reprend la page bonus de mon atelier d&apos;initiation à Strudel (Loop Sessions Worldwide, 28 novembre 2026, Bibliothèque d&apos;Étude et du Patrimoine de Toulouse). Le principe : un seul sample, 36 exemples, et une nouvelle famille de techniques à chaque étape. Pas besoin de savoir coder : chaque exemple s&apos;ouvre dans Strudel en un clic. Tu écoutes, tu changes un chiffre, tu réécoutes.
+            Tout ce que ces producteurs faisaient avec des samplers, on peut le faire en quelques lignes de code. Cet article reprend la page bonus de mon{' '}
+            <a href="https://live-coding-strudel.vercel.app/" target="_blank" rel="noopener">
+              atelier d&apos;initiation à Strudel
+            </a>{' '}
+            (Loop Sessions Worldwide, 28 novembre 2026, Bibliothèque d&apos;Étude et du Patrimoine de Toulouse). Le principe : un seul sample, 36 exemples, et une nouvelle famille de techniques à chaque étape. Pas besoin de savoir coder : chaque exemple s&apos;ouvre dans Strudel en un clic. Tu écoutes, tu changes un chiffre, tu réécoutes.
           </p>
 
           <h2>Quelques repères avant de jouer</h2>
