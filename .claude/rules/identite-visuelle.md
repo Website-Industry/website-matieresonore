@@ -59,6 +59,18 @@ Le bleu justifie la couleur. Les ondes SVG justifient les formes.
 - Le blanc peut apparaître en interaction : retournement de carte au clic
 - Toujours le style Matière Sonore : une maquette ou une page proposée (HTML d'un projet Claude, cheat sheet, page externe) apporte son contenu et son comportement, jamais son style. Palette, typographies et cartes sont celles de ce fichier, sur le Blog comme dans le Labo
 
+## Sections sombres : les parties pratiques
+
+Une page peut alterner fond crème et bande sombre. La bande sombre signale la partie où l'on manipule : module interactif, instrument, jeu, exercice.
+
+- Fond `--bg-dark` (#0d1a2e), en bande pleine largeur qui touche les bords de l'écran, contenu centré comme le reste de la page
+- Réservée aux parties pratiques, pas à la décoration : une ou deux bandes par page au plus, le texte d'explication reste sur le crème
+- Texte clair (#e8eaf0, secondaire #b0b4c0) ; bleu et violet passent à leurs tons lumineux (#33b5e0, #a77bff), le petit texte prend le ton vif (voir Accents par type)
+- Boutons et contrôles pensés pour le sombre : bouton principal plein en bleu lumineux, boutons secondaires en contour
+- Le blanc et le crème n'y apparaissent que comme matière de l'objet manipulé (touches de clavier, cartes qu'on retourne)
+- Espacement généreux au-dessus et en dessous, pour que la bande se lise comme un objet à part
+- Exemple de référence : le prototype « Une gamme, c'est une formule » (décision du 17/12/2026)
+
 ## Mode sombre (à venir)
 
 Pas encore en place. Piste validée par Marc, tirée de la maquette de la page Intervalles, à adapter aux accents du site le moment venu :
