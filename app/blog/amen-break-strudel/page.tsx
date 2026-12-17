@@ -43,6 +43,66 @@ function VideoYouTube({ src, titre, legende }: { src: string; titre: string; leg
   )
 }
 
+// Carte vers une ressource externe : bandeau de couleur, ondes concentriques,
+// et une flèche qui avance au survol.
+function CarteLien({
+  href,
+  couleur,
+  encre,
+  surtitre,
+  titre,
+  texte,
+  adresse,
+}: {
+  href: string
+  couleur: string
+  encre: string
+  surtitre: string
+  titre: string
+  texte: string
+  adresse: string
+}) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener"
+      className="group relative flex flex-col overflow-hidden rounded-[14px] bg-[var(--bg-card)] p-6 !no-underline shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md hover:!opacity-100"
+    >
+      <span className="absolute inset-x-0 top-0 h-1.5" style={{ backgroundColor: couleur }} />
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 120 120"
+        className="pointer-events-none absolute -right-8 -top-8 h-36 w-36 opacity-25 transition-transform duration-500 group-hover:scale-110"
+      >
+        {[14, 28, 42, 56].map((r) => (
+          <circle key={r} cx="60" cy="60" r={r} fill="none" stroke={couleur} strokeWidth="2" />
+        ))}
+      </svg>
+      <span className="relative text-xs font-bold uppercase tracking-wide" style={{ color: encre }}>
+        {surtitre}
+      </span>
+      <span
+        className="relative mt-2 text-xl font-bold leading-snug text-[var(--text-primary)]"
+        style={{ fontFamily: 'var(--font-syne)' }}
+      >
+        {titre}
+      </span>
+      <span className="relative mt-2 flex-1 text-[0.95rem] leading-relaxed text-[var(--text-muted)]">{texte}</span>
+      <span className="relative mt-5 flex items-center justify-between gap-3 text-sm font-semibold" style={{ color: encre }}>
+        <span className="truncate">{adresse}</span>
+        <span
+          className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--text-primary)] transition-transform duration-200 group-hover:translate-x-1"
+          style={{ backgroundColor: couleur }}
+          aria-hidden="true"
+        >
+          →
+        </span>
+      </span>
+    </a>
+  )
+}
+
 function Partie({ numero, partie }: { numero: number; partie: (typeof parties)[number] }) {
   const dejaLiees = new Set<string>()
   return (
@@ -131,16 +191,29 @@ export default function AmenBreakStrudelPage() {
           ))}
 
           <h2>Pour aller plus loin</h2>
+          <p>Tu as fait le tour de ce qu&apos;on peut tirer d&apos;un seul sample.</p>
+          <div className="my-8 grid gap-5 sm:grid-cols-2">
+            <CarteLien
+              href="https://live-coding-strudel.vercel.app/amen.html"
+              couleur="var(--accent-blog)"
+              encre="var(--accent-blog-ink)"
+              surtitre="La page de l'atelier"
+              titre="Les 36 exemples, en un seul code"
+              texte="La page de l'atelier rassemble les 36 exemples, avec la description de chaque fonction."
+              adresse="live-coding-strudel.vercel.app"
+            />
+            <CarteLien
+              href="https://strudel.cc/workshop/getting-started/"
+              couleur="var(--accent-blue)"
+              encre="var(--accent-blue)"
+              surtitre="Le tutoriel officiel"
+              titre="Apprendre Strudel pas à pas"
+              texte="Pour apprendre Strudel pas à pas, le tutoriel officiel est très bien fait."
+              adresse="strudel.cc"
+            />
+          </div>
           <p>
-            Tu as fait le tour de ce qu&apos;on peut tirer d&apos;un seul sample. La page de l&apos;atelier rassemble les 36 exemples, avec la description de chaque fonction :{' '}
-            <a href="https://live-coding-strudel.vercel.app/amen.html" target="_blank" rel="noopener">
-              live-coding-strudel.vercel.app/amen.html
-            </a>
-            . Pour apprendre Strudel pas à pas, le tutoriel officiel est très bien fait :{' '}
-            <a href="https://strudel.cc/workshop/getting-started/" target="_blank" rel="noopener">
-              strudel.cc/workshop/getting-started/
-            </a>
-            . Et surtout : ouvre un exemple, casse-le, écoute ce qui se passe. C&apos;est exactement comme ça qu&apos;est née la jungle.
+            <strong>Et surtout : ouvre un exemple, casse-le, écoute ce qui se passe.</strong> C&apos;est exactement comme ça qu&apos;est née la jungle.
           </p>
         </article>
       </div>
