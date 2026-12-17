@@ -102,6 +102,14 @@ export const registre: EntreePage[] = [
     extrait: 'Quatre mesures de batterie de 1969, devenues le sample le plus utilisé de l\'histoire : 36 exemples de live coding à ouvrir dans Strudel en un clic.',
     tags: ['live coding', 'son numérique', 'histoire'],
   },
+  {
+    slug: 'gamme-formule',
+    type: ['labo'],
+    titre: "Une gamme, c'est une formule",
+    date: '2026-12-17',
+    extrait: "Pas une liste de notes : un motif d'écarts. On pose le gabarit d'une gamme n'importe où sur le clavier, on change le diapason, et elle sonne toujours pareil.",
+    tags: ['théorie', 'gammes'],
+  },
 ]
 
 export function listerParType(type: TypePage): EntreePage[] {
