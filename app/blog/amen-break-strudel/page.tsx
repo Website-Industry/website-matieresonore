@@ -159,9 +159,9 @@ export default function AmenBreakStrudelPage() {
             Vingt ans plus tard, les producteurs hip-hop trouvent ces quatre mesures sur des compilations de breaks. Au début des années 90, la scène britannique s&apos;en empare : elle les accélère, les découpe, les pitche et les retourne. La jungle et la drum&apos;n&apos;bass sont en grande partie nées de ce geste. Aujourd&apos;hui, l&apos;Amen break passe pour le sample le plus utilisé de l&apos;histoire. Coleman, lui, n&apos;a jamais touché de droits dessus.
           </p>
           <VideoYouTube
-            src="https://www.youtube-nocookie.com/embed/46gspanRNAQ?playlist=TMZi25Pq3T8,7VfWmeBo0vs,jyJU2136ym4"
-            titre="Quatre morceaux qui samplent l'Amen break"
-            legende="Quatre usages parmi des milliers, du hip-hop au rock en passant par la jungle : Mantronix, « King of the Beats » (1988), N.W.A, « Straight Outta Compton » (1988), Shy FX & UK Apachi, « Original Nuttah » (1994), et Oasis, « D'You Know What I Mean? » (1997)."
+            src="https://www.youtube-nocookie.com/embed/46gspanRNAQ?playlist=TMZi25Pq3T8,7VfWmeBo0vs"
+            titre="Trois morceaux qui samplent l'Amen break"
+            legende="Trois usages parmi des milliers, du hip-hop à la jungle : Mantronix, « King of the Beats » (1988), N.W.A, « Straight Outta Compton » (1988), et Shy FX & UK Apachi, « Original Nuttah » (1994)."
           />
           <p>
             Tout ce que ces producteurs faisaient avec des samplers, on peut le faire en quelques lignes de code. Cet article reprend la page bonus de mon{' '}
