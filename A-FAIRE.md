@@ -1,6 +1,6 @@
 # À faire
 
-Reste à faire technique. Le pourquoi éditorial vit dans le projet Claude.
+Reste à faire technique. Le pourquoi éditorial vit dans le dossier Drive du projet.
 
 ## Contenu
 
@@ -10,7 +10,7 @@ Reste à faire technique. Le pourquoi éditorial vit dans le projet Claude.
 
 - [x] Navigation générale
 - [ ] Pied de page
-- [ ] Page « À propos » : structure technique, le texte vient du projet Claude
+- [ ] Page « À propos » : structure technique, le texte vient du dossier Drive du projet
 
 ## Identité visuelle
 
