@@ -60,6 +60,6 @@ Le chargement automatique des règles est propre à Claude Code, et n'existe pas
 - `.claude/rules/labo.md` : chargée en travaillant sur `app/labo/**`. À lire avant de créer ou modifier une page du Labo
 - `.claude/settings.json` : permissions de Claude Code, chargées au démarrage. À lire pour savoir ce qui est autorisé ou refusé
 - `journal/` : historique et apprentissage. À ne lire que sur demande
-- `A-FAIRE.md` : reste à faire technique. À lire avant de proposer la suite
+- Issues GitHub du dépôt : seul endroit du reste à faire (labels `fonctionnalité`, `amélioration`, `bug`, `idée`, `article`). À lire avant de proposer la suite ; jamais de liste de tâches dans un fichier du dépôt
 - Dossier Drive du projet (privé, connecteur Google Drive) : le pourquoi éditorial et les briefs. Lire `contexte-matiere-sonore.md` en début de session ; briefs de session dans `briefs/`, nommés `brief-AAAA-MM-JJ.md` ; brouillons d'articles dans `fiches/`, maquettes HTML dans `prototypes/`
 - Trouver ce dossier : son identifiant est dans la variable d'environnement `MATIERE_SONORE_DRIVE_FOLDER_ID`, jamais versionnée. Absente ou Drive inaccessible : demander à Marc, ne rien deviner
