@@ -389,7 +389,7 @@ export function GammeFormule() {
 
       {/* La formule */}
       <section className="mt-16 md:mt-20">
-        <h2 className={titreH2} style={{ fontFamily: 'var(--font-syne)' }}>
+        <h2 className={titreH2} style={{ fontFamily: 'var(--font-titres)' }}>
           La formule
         </h2>
         <p className={chapo} style={{ color: 'var(--text-muted)' }}>
@@ -428,7 +428,7 @@ export function GammeFormule() {
         style={{ background: 'var(--bg-dark)', color: CLAIR }}
       >
         <div className="mx-auto max-w-4xl">
-          <h2 className={titreH2} style={{ fontFamily: 'var(--font-syne)', color: '#fff' }}>
+          <h2 className={titreH2} style={{ fontFamily: 'var(--font-titres)', color: '#fff' }}>
             Pose-la n&apos;importe où
           </h2>
           <p className={chapo} style={{ color: CLAIR_2 }}>
@@ -437,7 +437,7 @@ export function GammeFormule() {
 
           <div className="mt-6 grid items-end gap-6 md:grid-cols-[1.1fr_1fr]">
             <div aria-live="polite">
-              <div className="text-[2.5rem] font-extrabold leading-none text-white md:text-6xl" style={{ fontFamily: 'var(--font-syne)' }}>
+              <div className="text-[2.5rem] font-extrabold leading-none text-white md:text-6xl" style={{ fontFamily: 'var(--font-titres)' }}>
                 {nomNote(etat.midi)}
                 <small className="ms-2 text-[0.45em] font-bold" style={{ color: VIOLET_LUM }}>
                   {nomGamme.toLowerCase()}
@@ -467,7 +467,7 @@ export function GammeFormule() {
               <label htmlFor="gf-diapason" className="text-[13px] font-bold" style={{ color: CLAIR_2 }}>
                 Diapason : le La vaut
               </label>
-              <b className="text-[26px] text-white" style={{ fontFamily: 'var(--font-syne)' }}>
+              <b className="text-[26px] text-white" style={{ fontFamily: 'var(--font-titres)' }}>
                 {frDiapason(etat.diapason)} Hz
               </b>
               <span className="flex gap-1.5">
@@ -535,7 +535,7 @@ export function GammeFormule() {
 
       {/* Ce qui bouge, ce qui reste */}
       <section>
-        <h2 className={titreH2} style={{ fontFamily: 'var(--font-syne)' }}>
+        <h2 className={titreH2} style={{ fontFamily: 'var(--font-titres)' }}>
           Ce qui bouge, ce qui reste
         </h2>
         <p className={chapo} style={{ color: 'var(--text-muted)' }}>
@@ -565,7 +565,7 @@ export function GammeFormule() {
           </div>
           {demiTonsAvecOctave(etat.gamme).map((v, i) => (
             <div key={i} className="my-1.5 grid grid-cols-[2.4em_minmax(0,1fr)_minmax(0,1.25fr)_minmax(0,1fr)] items-center gap-2">
-              <span className="font-extrabold" style={{ fontFamily: 'var(--font-syne)', color: 'var(--text-muted)' }}>
+              <span className="font-extrabold" style={{ fontFamily: 'var(--font-titres)', color: 'var(--text-muted)' }}>
                 {DEGRES[i]}
               </span>
               <span

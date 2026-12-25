@@ -84,7 +84,7 @@ function CarteLien({
       </span>
       <span
         className="relative mt-2 text-xl font-bold leading-snug text-[var(--text-primary)]"
-        style={{ fontFamily: 'var(--font-syne)' }}
+        style={{ fontFamily: 'var(--font-titres)' }}
       >
         {titre}
       </span>
@@ -132,7 +132,7 @@ export default function AmenBreakStrudelPage() {
         <Link
           href="/blog"
           className="mb-10 inline-flex items-center gap-1 text-sm transition-opacity duration-200 hover:opacity-70"
-          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-dm-sans)' }}
+          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-texte)' }}
         >
           ← Blog
         </Link>
@@ -140,7 +140,7 @@ export default function AmenBreakStrudelPage() {
         <article className="prose-article">
           <h1
             className="text-3xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             L&apos;Amen break : six secondes de batterie pour apprendre Strudel
           </h1>

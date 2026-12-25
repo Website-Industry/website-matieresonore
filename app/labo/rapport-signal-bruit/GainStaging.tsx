@@ -194,7 +194,7 @@ export function GainStaging() {
         <label htmlFor="gain-preampli" className="text-sm font-medium">
           1. Niveau d’enregistrement (gain du préampli)
         </label>
-        <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+        <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
           {niveau} dBFS
         </span>
       </div>
@@ -215,7 +215,7 @@ export function GainStaging() {
         <label htmlFor="boost" className="text-sm font-medium">
           2. Boost au mixage, pour remonter le signal à 0 dBFS
         </label>
-        <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+        <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
           +{Math.round(boostApplique)} dB <span className="text-sm font-normal text-[var(--text-muted)]">sur {requis}</span>
         </span>
       </div>
@@ -247,19 +247,19 @@ export function GainStaging() {
       <div className="mt-6 grid gap-3 sm:grid-cols-3">
         <div className="rounded-xl border border-[var(--line)] p-4">
           <div className="text-xs text-[var(--text-muted)]">SNR effectif à l’enregistrement</div>
-          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
             {snrEffectif(niveau)} dB
           </div>
         </div>
         <div className="rounded-xl border border-[var(--line)] p-4">
           <div className="text-xs text-[var(--text-muted)]">Boost requis en post-prod</div>
-          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
             +{requis} dB
           </div>
         </div>
         <div className="rounded-xl border border-[var(--line)] p-4">
           <div className="text-xs text-[var(--text-muted)]">Bruit après le boost complet</div>
-          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
             {PLANCHER_DBFS + requis} dBFS
           </div>
         </div>

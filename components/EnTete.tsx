@@ -48,7 +48,7 @@ export default function EnTete() {
           href="/"
           aria-label="Matière Sonore, accueil"
           className={`flex items-center gap-1 whitespace-nowrap min-[380px]:gap-2 text-sm font-extrabold text-[var(--text-primary)] min-[380px]:text-base min-[760px]:text-[1.15rem] ${focusClavier}`}
-          style={{ fontFamily: 'var(--font-syne)' }}
+          style={{ fontFamily: 'var(--font-titres)' }}
         >
           <Marque />
           Matière Sonore
@@ -60,7 +60,7 @@ export default function EnTete() {
               key={lien.href}
               href={lien.href}
               className={`group relative inline-block px-1 py-1 text-sm font-bold text-[var(--text-primary)] min-[380px]:text-base min-[760px]:px-3 ${focusClavier}`}
-              style={{ fontFamily: 'var(--font-syne)' }}
+              style={{ fontFamily: 'var(--font-titres)' }}
             >
               {lien.libelle}
               <span

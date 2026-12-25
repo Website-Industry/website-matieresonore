@@ -78,21 +78,21 @@ function Carte({
 
       <h3
         className="mb-2 text-[1.2rem] font-bold leading-snug text-[var(--text-primary)] transition-colors duration-200 group-hover:text-[var(--accent-blue)] motion-reduce:transition-none"
-        style={{ fontFamily: 'var(--font-syne)' }}
+        style={{ fontFamily: 'var(--font-titres)' }}
       >
         {entree.titre}
       </h3>
 
       <p
         className="mb-4 text-sm leading-relaxed text-[var(--text-muted)]"
-        style={{ fontFamily: 'var(--font-dm-sans)' }}
+        style={{ fontFamily: 'var(--font-texte)' }}
       >
         {entree.extrait}
       </p>
 
       <div
         className="mt-auto flex items-center justify-between gap-4 text-xs"
-        style={{ fontFamily: 'var(--font-dm-sans)' }}
+        style={{ fontFamily: 'var(--font-texte)' }}
       >
         <time dateTime={entree.date} className="text-[var(--text-muted)]">
           {formatDate(entree.date)}
@@ -116,19 +116,19 @@ export default function Home() {
         <div className="relative mx-auto max-w-[72rem]">
           <h1
             className="max-w-[14ch] text-[length:min(10.4vw,3rem)] font-extrabold leading-tight tracking-tight text-[var(--text-primary)] [text-wrap:balance] md:text-7xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             Plongeons dans la musique.
           </h1>
           <p
             className="mt-6 text-lg text-[var(--text-muted)]"
-            style={{ fontFamily: 'var(--font-dm-sans)' }}
+            style={{ fontFamily: 'var(--font-texte)' }}
           >
             Ressentir ce qu'on comprend. Comprendre ce qu'on ressent.
           </p>
           <p
-            className="mt-2 text-sm font-light text-[var(--text-muted)]"
-            style={{ fontFamily: 'var(--font-dm-sans)' }}
+            className="mt-2 text-sm text-[var(--text-muted)]"
+            style={{ fontFamily: 'var(--font-texte)' }}
           >
             Un carnet d'immersions sonores par Marc Charton
           </p>
@@ -146,21 +146,21 @@ export default function Home() {
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <h2
                       className="text-[1.9rem] font-extrabold text-[var(--text-primary)]"
-                      style={{ fontFamily: 'var(--font-syne)' }}
+                      style={{ fontFamily: 'var(--font-titres)' }}
                     >
                       {colonne.titre}
                     </h2>
                     <Link
                       href={`/${colonne.type}`}
                       className="rounded text-sm font-medium transition-opacity duration-200 hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-blue)] motion-reduce:transition-none"
-                      style={{ color: colonne.ink, fontFamily: 'var(--font-dm-sans)' }}
+                      style={{ color: colonne.ink, fontFamily: 'var(--font-texte)' }}
                     >
                       {colonne.lienTout}
                     </Link>
                   </div>
                   <p
                     className="mt-1 text-[var(--text-muted)]"
-                    style={{ fontFamily: 'var(--font-dm-sans)' }}
+                    style={{ fontFamily: 'var(--font-texte)' }}
                   >
                     {colonne.phrase}
                   </p>
@@ -180,7 +180,7 @@ export default function Home() {
                   {entrees.length < 3 && (
                     <p
                       className="rounded-[14px] border border-dashed border-[var(--line)] p-6 text-sm text-[var(--text-muted)]"
-                      style={{ fontFamily: 'var(--font-dm-sans)' }}
+                      style={{ fontFamily: 'var(--font-texte)' }}
                     >
                       <strong className="font-medium">{colonne.prochain}</strong>{' '}
                       {colonne.suiteProchain}

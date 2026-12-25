@@ -20,7 +20,7 @@ export function Carte({ children, className = '' }: { children: ReactNode; class
 
 export function Titre({ children }: { children: ReactNode }) {
   return (
-    <div className="mb-1 text-lg font-bold leading-snug text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-syne)' }}>
+    <div className="mb-1 text-lg font-bold leading-snug text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-titres)' }}>
       {children}
     </div>
   )

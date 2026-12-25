@@ -58,7 +58,7 @@ export function Quantification() {
         <label htmlFor="resolution" className="text-sm font-medium">
           Résolution
         </label>
-        <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+        <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
           {bits} bits
         </span>
       </div>
@@ -77,13 +77,13 @@ export function Quantification() {
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
         <div className="rounded-xl border border-[var(--line)] p-4">
           <div className="text-xs text-[var(--text-muted)]">Dynamique théorique</div>
-          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
             {dynamiqueTheorique(bits)} dB
           </div>
         </div>
         <div className="rounded-xl border border-[var(--line)] p-4">
           <div className="text-xs text-[var(--text-muted)]">Paliers de quantification</div>
-          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+          <div className="mt-1 text-2xl font-extrabold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
             {paliersReels(bits).toLocaleString('fr-FR')}
           </div>
         </div>

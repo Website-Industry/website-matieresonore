@@ -88,7 +88,7 @@ export function Accordeon({ intervalles }: { intervalles: Intervalle[] }) {
                   <span className="min-w-[2.75rem] rounded-full bg-[rgba(0,150,199,0.12)] px-2.5 py-0.5 text-center text-sm font-bold text-[var(--text-primary)]">
                     {iv.cle}
                   </span>
-                  <span className="text-base font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-syne)' }}>
+                  <span className="text-base font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-titres)' }}>
                     {iv.nom}
                   </span>
                   <span className="text-xs text-[var(--text-muted)]">{iv.demiTons}</span>

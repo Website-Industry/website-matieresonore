@@ -1,18 +1,12 @@
 import type { Metadata } from "next";
-import { Syne, DM_Sans } from "next/font/google";
+import { Gabarito } from "next/font/google";
 import EnTete from "@/components/EnTete";
 import "./globals.css";
 
-const syne = Syne({
-  variable: "--font-syne",
+// Police variable : toutes les graisses de 400 à 900 sont disponibles
+const gabarito = Gabarito({
+  variable: "--font-gabarito",
   subsets: ["latin"],
-  weight: ["700", "800"],
-});
-
-const dmSans = DM_Sans({
-  variable: "--font-dm-sans",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
 });
 
 export const metadata: Metadata = {
@@ -28,7 +22,7 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${syne.variable} ${dmSans.variable} h-full antialiased`}
+      className={`${gabarito.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <EnTete />

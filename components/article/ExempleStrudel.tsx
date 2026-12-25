@@ -130,7 +130,7 @@ export function ExempleStrudel({
         >
           {String(numero).padStart(2, '0')}
         </span>
-        <span className="text-lg font-bold leading-snug text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-syne)' }}>
+        <span className="text-lg font-bold leading-snug text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-titres)' }}>
           {titre}
         </span>
       </div>

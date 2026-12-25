@@ -54,7 +54,7 @@ export default function GammeMineureNaturellePage() {
         <Link
           href="/blog"
           className="mb-10 inline-flex items-center gap-1 text-sm transition-opacity duration-200 hover:opacity-70"
-          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-dm-sans)' }}
+          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-texte)' }}
         >
           ← Blog
         </Link>
@@ -62,7 +62,7 @@ export default function GammeMineureNaturellePage() {
         <article className="prose-article">
           <h1
             className="text-3xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             Pourquoi la gamme mineure naturelle garde une seconde majeure
           </h1>
@@ -363,7 +363,7 @@ export default function GammeMineureNaturellePage() {
                 <div key={a.deg} className="flex items-center gap-2">
                   {i > 0 && <Fleche />}
                   <div className="rounded-xl border-2 px-4 py-3 text-center" style={{ borderColor: a.c }}>
-                    <div className="text-xl font-extrabold" style={{ fontFamily: 'var(--font-syne)', color: a.c }}>{a.deg}</div>
+                    <div className="text-xl font-extrabold" style={{ fontFamily: 'var(--font-titres)', color: a.c }}>{a.deg}</div>
                     <div className="text-xs font-medium text-[var(--text-primary)]">{a.notes}</div>
                     <div className="text-[0.65rem] text-[var(--text-muted)]">{a.info}</div>
                   </div>
@@ -498,13 +498,13 @@ export default function GammeMineureNaturellePage() {
             <Carte>
               <div className="mb-2 text-xs font-semibold uppercase tracking-wide" style={{ color: BLEU }}>Ce qu'on a eu</div>
               <Titre>Un système tonal</Titre>
-              <div className="mt-2 text-2xl font-extrabold" style={{ fontFamily: 'var(--font-syne)', color: BLEU }}>V → I</div>
+              <div className="mt-2 text-2xl font-extrabold" style={{ fontFamily: 'var(--font-titres)', color: BLEU }}>V → I</div>
               <div className="mt-1 text-sm text-[var(--text-muted)]">La dominante au centre de tout.</div>
             </Carte>
             <Carte>
               <div className="mb-2 text-xs font-semibold uppercase tracking-wide" style={{ color: ORANGE }}>Ce qu'on aurait pu avoir</div>
               <Titre>Un système plus modal</Titre>
-              <div className="mt-2 text-2xl font-extrabold" style={{ fontFamily: 'var(--font-syne)', color: ORANGE }}>♭II → I</div>
+              <div className="mt-2 text-2xl font-extrabold" style={{ fontFamily: 'var(--font-titres)', color: ORANGE }}>♭II → I</div>
               <div className="mt-1 text-sm text-[var(--text-muted)]">Il existe : le flamenco en vit, sans manquer de résolution.</div>
             </Carte>
           </div>
@@ -515,7 +515,7 @@ export default function GammeMineureNaturellePage() {
           <div className="my-6 grid gap-3 sm:grid-cols-2">
             {resume.map((r) => (
               <div key={r.mot} className="rounded-[14px] border-l-4 bg-[var(--bg-card)] px-4 py-3 shadow-sm" style={{ borderColor: r.couleur }}>
-                <div className="font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-syne)' }}>{r.mot}</div>
+                <div className="font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-titres)' }}>{r.mot}</div>
                 <div className="text-sm text-[var(--text-muted)]">{r.ligne}</div>
               </div>
             ))}

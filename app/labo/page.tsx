@@ -15,7 +15,7 @@ export default function LaboPage() {
         <div className="mb-12">
           <h1
             className="text-4xl font-extrabold tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             Labo
           </h1>
@@ -25,7 +25,7 @@ export default function LaboPage() {
           />
           <p
             className="mt-4 text-[var(--text-muted)]"
-            style={{ fontFamily: 'var(--font-dm-sans)' }}
+            style={{ fontFamily: 'var(--font-texte)' }}
           >
             Ressources, outils interactifs, pages expérimentales.
           </p>
@@ -33,7 +33,7 @@ export default function LaboPage() {
 
         {/* Liste */}
         {pages.length === 0 ? (
-          <p className="text-[var(--text-muted)]" style={{ fontFamily: 'var(--font-dm-sans)' }}>
+          <p className="text-[var(--text-muted)]" style={{ fontFamily: 'var(--font-texte)' }}>
             Aucune page pour l'instant.
           </p>
         ) : (
@@ -46,13 +46,13 @@ export default function LaboPage() {
                 >
                   <h2
                     className="mb-2 text-lg font-bold leading-snug text-[var(--text-primary)] transition-colors duration-200 group-hover:text-[var(--accent-blue)]"
-                    style={{ fontFamily: 'var(--font-syne)' }}
+                    style={{ fontFamily: 'var(--font-titres)' }}
                   >
                     {page.titre}
                   </h2>
                   <p
                     className="text-sm leading-relaxed text-[var(--text-muted)]"
-                    style={{ fontFamily: 'var(--font-dm-sans)' }}
+                    style={{ fontFamily: 'var(--font-texte)' }}
                   >
                     {page.extrait}
                   </p>
