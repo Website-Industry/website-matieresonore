@@ -175,7 +175,7 @@ export default function AmenBreakStrudelPage() {
           <p>
             Strudel compte le temps en cycles. Tous les exemples commencent par deux lignes : la première charge les samples, la seconde fixe le tempo.
           </p>
-          <BlocCode code={preambule} />
+          <BlocCode code={preambule} vignette="preambule" />
           <p>
             Pas besoin de les recopier : elles sont ajoutées automatiquement quand tu ouvres un exemple. Ensuite, trois repères suffisent :
           </p>

@@ -80,7 +80,7 @@ export default function GammeMineureNaturellePage() {
           />
 
           {/* ── Le problème en un coup d'œil ── */}
-          <Carte className="my-8">
+          <Carte className="my-8" vignette="intervalles-depuis-la-tonique">
             <Titre>Les intervalles depuis la tonique</Titre>
             <div className="mb-4 text-sm text-[var(--text-muted)]">Un intrus dans le mineur.</div>
             <div className="overflow-x-auto">
@@ -167,7 +167,7 @@ export default function GammeMineureNaturellePage() {
             ]}
           />
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="deux-departs">
             <Titre>Mêmes touches blanches, deux départs</Titre>
             <div className="mb-4 text-sm text-[var(--text-muted)]">Partir de La donne l'éolien, partir de Mi donne le phrygien.</div>
             <Clavier
@@ -221,7 +221,7 @@ export default function GammeMineureNaturellePage() {
           />
 
           <div className="my-6 grid gap-4 sm:grid-cols-2">
-            <Carte>
+            <Carte vignette="do-mineur-naturel">
               <Titre>Do mineur naturel</Titre>
               <div className="mb-3 flex flex-wrap items-center gap-1">
                 <Note couleur={VIOLET}>Sol m</Note>
@@ -244,7 +244,7 @@ export default function GammeMineureNaturellePage() {
               <Verdict ok>Une vraie dominante</Verdict>
             </Carte>
 
-            <Carte>
+            <Carte vignette="do-phrygien">
               <Titre>Do phrygien</Titre>
               <div className="mb-3 flex flex-wrap items-center gap-1">
                 <Note couleur={VIOLET}>Sol dim</Note>

@@ -10,9 +10,10 @@ export const SOMBRE = 'var(--text-primary)'
 
 /* ── Petites briques visuelles ─────────────────────────────── */
 
-export function Carte({ children, className = '' }: { children: ReactNode; className?: string }) {
+// `vignette` : identifiant de la carte, qui la fait aussi apparaître sur le mur de l'accueil
+export function Carte({ children, className = '', vignette }: { children: ReactNode; className?: string; vignette?: string }) {
   return (
-    <div className={`rounded-[14px] bg-[var(--bg-card)] p-5 shadow-sm md:p-6 ${className}`}>
+    <div id={vignette} data-vignette={vignette && ''} className={`rounded-[14px] bg-[var(--bg-card)] p-5 shadow-sm md:p-6 ${className}`}>
       {children}
     </div>
   )

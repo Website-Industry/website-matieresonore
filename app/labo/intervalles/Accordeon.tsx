@@ -71,11 +71,11 @@ export function Accordeon({ intervalles }: { intervalles: Intervalle[] }) {
 
   return (
     <div className="flex flex-col gap-3">
-      {intervalles.map((iv) => {
+      {intervalles.map((iv, i) => {
         const ouvert = ouverts.has(iv.cle)
         const idCorps = `intervalle-${iv.cle}`
         return (
-          <section key={iv.cle} className="overflow-hidden rounded-[14px] bg-[var(--bg-card)] shadow-sm">
+          <section key={iv.cle} id={iv.cle} data-vignette={i === 0 ? '' : undefined} className="overflow-hidden rounded-[14px] bg-[var(--bg-card)] shadow-sm">
             <div className="flex items-center gap-2 pr-4">
               <button
                 type="button"

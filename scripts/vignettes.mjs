@@ -1,5 +1,5 @@
-// Vignettes du mur de l'accueil : photographie les schémas et les instruments
-// de chaque page du registre, puis écrit public/vignettes/ et lib/vignettes.json.
+// Vignettes du mur de l'accueil : photographie, dans chaque page du registre,
+// les éléments qui portent `data-vignette` et un `id`, puis écrit public/vignettes/ et lib/vignettes.json.
 //
 // À relancer après l'ajout ou la modification d'une page (voir AGENTS.md) :
 //   npm run build && npm run start
@@ -14,49 +14,22 @@ import sharp from 'sharp'
 
 const SITE = process.env.SITE ?? 'http://localhost:3000'
 const DOSSIER = 'public/vignettes'
-// Au-delà, les blocs d'une même page se ressemblent trop
-const MAX_CODE = 2
-const MAX_TABLEAUX = 1
 
 const registre = await readFile('lib/registre.ts', 'utf8')
 const pages = [...registre.matchAll(/slug: '([^']+)',\s+type: \['(blog|labo)'/g)].map((m) => ({ slug: m[1], type: m[2] }))
 if (pages.length === 0) throw new Error('Aucune page trouvée dans lib/registre.ts')
 
-// Dans la page : repère les blocs visuels les plus hauts dans l'arbre et les numérote
-function reperer({ maxCode, maxTableaux }) {
-  const fond = getComputedStyle(document.body).backgroundColor
-  const trouves = []
-  const compte = { code: 0, tableau: 0 }
-
-  const visuel = (e) =>
-    e.matches('svg, pre, table') || e.querySelector('svg, canvas, input, table') || e.querySelectorAll('button').length > 1
-
-  const encadre = (e, r) => {
-    const couleur = getComputedStyle(e).backgroundColor
-    if (e.matches('pre, table, details, section[class*="rounded"]')) return true
-    if (e.tagName.toLowerCase() === 'svg') return r.width > 200 && r.height > 60
-    return couleur !== 'rgba(0, 0, 0, 0)' && couleur !== fond && r.width > 250 && r.height > 60
-  }
-
-  const parcourir = (parent) => {
-    for (const e of parent.children) {
-      const r = e.getBoundingClientRect()
-      if (!encadre(e, r) || !(visuel(e) || e.querySelector('button'))) {
-        parcourir(e)
-        continue
-      }
-      const code = e.matches('pre')
-      const tableau = !code && (e.matches('table') || (e.querySelector('table') && !e.querySelector('svg, input')))
-      if (code && ++compte.code > maxCode) continue
-      if (tableau && ++compte.tableau > maxTableaux) continue
-      e.setAttribute('data-vignette', String(trouves.length))
-      const lignes = (e.innerText ?? '').split('\n').map((l) => l.trim()).filter(Boolean)
-      trouves.push({ jouable: Boolean(e.querySelector('input, button')), legende: code || tableau ? '' : (lignes[0] ?? '') })
-    }
-  }
-  parcourir(document.querySelector('main'))
-  return trouves
+// Dans la page : les éléments à photographier
+function reperer() {
+  return [...document.querySelectorAll('main [data-vignette]')].map((e) => ({
+    id: e.id,
+    jouable: Boolean(e.querySelector('input, button')),
+    legende: e.matches('pre') || e.querySelector('table') ? '' : ((e.innerText ?? '').split('\n').map((l) => l.trim()).find(Boolean) ?? ''),
+  }))
 }
+
+// Le site doit répondre avant d'effacer quoi que ce soit
+if (!(await fetch(SITE).catch(() => null))?.ok) throw new Error(`Site injoignable : ${SITE}`)
 
 await rm(DOSSIER, { recursive: true, force: true })
 await mkdir(DOSSIER, { recursive: true })
@@ -76,13 +49,13 @@ for (const { slug, type } of pages) {
   await onglet.evaluate(() => document.fonts.ready)
   await onglet.waitForTimeout(700)
 
-  let blocs = await onglet.evaluate(reperer, { maxCode: MAX_CODE, maxTableaux: MAX_TABLEAUX })
-  // Une longue liste repliable se répète : sa première section suffit
-  if (blocs.length > 11) blocs = blocs.slice(0, 1)
+  const blocs = await onglet.evaluate(reperer)
+  const ids = blocs.map((b) => b.id)
+  if (ids.includes('') || new Set(ids).size < ids.length) throw new Error(`${slug} : chaque data-vignette doit avoir un id unique`)
 
-  for (const [i, bloc] of blocs.entries()) {
-    const png = await onglet.locator(`[data-vignette="${i}"]`).screenshot()
-    const nom = `${slug}-${i + 1}.webp`
+  for (const bloc of blocs) {
+    const png = await onglet.locator(`[id="${bloc.id}"]`).screenshot()
+    const nom = `${slug}-${bloc.id}.webp`
     const { width, height } = await sharp(png).webp({ quality: 82 }).toFile(`${DOSSIER}/${nom}`)
     vignettes.push({ slug, fichier: nom, largeur: width, hauteur: height, ...bloc })
   }

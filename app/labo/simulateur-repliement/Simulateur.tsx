@@ -294,7 +294,7 @@ export function Simulateur() {
     'rounded-full border px-4 py-2 text-sm font-medium transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-blue)] disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none'
 
   return (
-    <div className="mt-10 rounded-2xl bg-[var(--bg-card)] p-5 shadow-sm md:p-8">
+    <div id="simulateur" data-vignette className="mt-10 rounded-2xl bg-[var(--bg-card)] p-5 shadow-sm md:p-8">
       {/* Fréquence d'échantillonnage */}
       <fieldset>
         <legend className="mb-3 text-sm font-medium">Fréquence d&apos;échantillonnage</legend>

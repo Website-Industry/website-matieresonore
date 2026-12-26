@@ -144,7 +144,7 @@ export default function NyquistPage() {
             ]}
           />
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="une-onde-des-mesures">
             <Titre>Une onde, des mesures</Titre>
             <div className="mb-4 text-sm text-[var(--text-muted)]">Échantillonnage à 48&nbsp;kHz.</div>
             <div className="mb-1 text-sm font-semibold text-[var(--text-primary)]">Un son grave : beaucoup de points par cycle</div>
@@ -182,7 +182,7 @@ export default function NyquistPage() {
             ]}
           />
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="carre-a-24-khz">
             <Titre>Un carré à 24 kHz, vu en fréquences</Titre>
             <AxeFrequences
               max={130}
@@ -209,7 +209,7 @@ export default function NyquistPage() {
             ]}
           />
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="deux-ondes-possibles">
             <Titre>Mêmes points, deux ondes possibles</Titre>
             <div className="mb-4 text-sm text-[var(--text-muted)]">Un son à 26&nbsp;kHz échantillonné à 48&nbsp;kHz.</div>
             <Echantillons f={26} fs={48} duree={0.25} fantome titre="Le 26 kHz et son fantôme à 22 kHz passent par les mêmes échantillons" />
@@ -225,7 +225,7 @@ export default function NyquistPage() {
             ]}
           />
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="miroir-de-nyquist">
             <Titre>Un miroir posé sur la fréquence de Nyquist</Titre>
             <AxeFrequences
               min={16}
@@ -270,7 +270,7 @@ export default function NyquistPage() {
             ]}
           />
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="filtre-du-convertisseur">
             <Titre>Le filtre d&apos;un convertisseur à 44,1 kHz</Titre>
             <div className="mb-3 text-sm text-[var(--text-muted)]">Ce qui passe, ce qui est coupé, et la pente entre les deux.</div>
             <FiltrePasseBas />
@@ -375,13 +375,13 @@ export default function NyquistPage() {
             ]}
           />
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="pistes-en-biais">
             <Titre>Des pistes en biais</Titre>
             <div className="mb-3 text-sm text-[var(--text-muted)]">Chaque trait est un passage de la tête.</div>
             <BalayageHelicoidal />
           </Carte>
 
-          <Carte className="my-6">
+          <Carte className="my-6" vignette="adaptateur-pcm">
             <Titre>L&apos;adaptateur PCM</Titre>
             <div className="mb-4 text-sm text-[var(--text-muted)]">Un boîtier qui fait passer le son pour une image.</div>
             <div className="flex flex-wrap items-center gap-1.5">
