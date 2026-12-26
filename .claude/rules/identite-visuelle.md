@@ -25,7 +25,8 @@ Le bleu justifie la couleur. Les ondes SVG justifient les formes.
 - Light mode, fond crème chaud
 - Gabarito partout, titres et texte (décision du 26/12/2026 : Syne était trop large). Titres en 700 et 800, texte en 400 et 500, 600 pour insister
 - Passer par `--font-titres` et `--font-texte`, jamais par le nom de la police : elle se change dans `app/layout.tsx` et `app/globals.css`
-- Accueil en deux colonnes égales sur le fond crème, Blog à gauche et Labo à droite ; aucun espace ne doit paraître secondaire
+- Accueil : le titre, puis un mur en mosaïque serrée, bord à bord, sans séparer le Blog et le Labo (décision du 26/12/2026). La couleur de l'espace se lit sur les tuiles de titre et sur le titre au survol. Les listes classiques vivent dans `/blog` et `/labo`
+- Au survol d'une tuile : elle grossit, les autres s'effacent, le titre de sa page apparaît. Au clic, la page s'ouvre
 - En-tête collant sur toutes les pages : marque en cercles concentriques et nom à gauche, liens Blog et Labo à droite soulignés à la couleur de leur type
 
 ## Palette
