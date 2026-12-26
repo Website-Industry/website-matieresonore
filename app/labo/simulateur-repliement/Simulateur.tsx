@@ -327,7 +327,7 @@ export function Simulateur() {
           <label htmlFor="frequence-son" className="text-sm font-medium">
             Fréquence du son
           </label>
-          <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+          <span className="text-lg font-semibold tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
             {formatHz(f)}
           </span>
         </div>
@@ -407,7 +407,7 @@ export function Simulateur() {
 
       {/* Courbe de repliement */}
       <div className="mt-10">
-        <h3 className="mb-1 text-base font-bold" style={{ fontFamily: 'var(--font-syne)' }}>
+        <h3 className="mb-1 text-base font-bold" style={{ fontFamily: 'var(--font-titres)' }}>
           Le pli
         </h3>
         <p className="mb-3 text-sm text-[var(--text-muted)]">

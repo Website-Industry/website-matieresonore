@@ -10,7 +10,7 @@ export default function IaEtMusiquePage() {
         <Link
           href="/blog"
           className="mb-10 inline-flex items-center gap-1 text-sm transition-opacity duration-200 hover:opacity-70"
-          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-dm-sans)' }}
+          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-texte)' }}
         >
           ← Blog
         </Link>
@@ -18,7 +18,7 @@ export default function IaEtMusiquePage() {
         <article className="prose-article">
           <h1
             className="text-3xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             L'IA ne détruit pas la musique. Le système s'en chargeait déjà.
           </h1>

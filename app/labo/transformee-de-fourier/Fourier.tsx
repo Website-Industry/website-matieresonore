@@ -292,7 +292,7 @@ export function Fourier() {
             Harmoniques gardées
           </label>
           <span className="text-sm text-[var(--text-muted)]">
-            <span className="text-lg font-semibold text-[var(--text-primary)] tabular-nums" style={{ fontFamily: 'var(--font-syne)' }}>
+            <span className="text-lg font-semibold text-[var(--text-primary)] tabular-nums" style={{ fontFamily: 'var(--font-titres)' }}>
               {K}
             </span>
             {partEnergie !== null && (

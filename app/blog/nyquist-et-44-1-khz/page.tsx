@@ -28,7 +28,7 @@ function Legende({ items }: { items: { c: string; t: string; tirets?: boolean }[
 function Chiffre({ valeur, unite, legende, couleur = BLEU }: { valeur: string; unite: string; legende: ReactNode; couleur?: string }) {
   return (
     <div className="flex-1 rounded-xl border-2 px-4 py-3" style={{ borderColor: couleur }}>
-      <div className="text-3xl font-extrabold leading-none" style={{ fontFamily: 'var(--font-syne)', color: couleur }}>
+      <div className="text-3xl font-extrabold leading-none" style={{ fontFamily: 'var(--font-titres)', color: couleur }}>
         {valeur} <span className="text-base font-bold">{unite}</span>
       </div>
       <div className="mt-1 text-xs text-[var(--text-muted)]">{legende}</div>
@@ -53,7 +53,7 @@ function Barre({ label, valeur, max, texte, couleur }: { label: string; valeur: 
 function Facteur({ n, sous }: { n: string; sous: string }) {
   return (
     <div className="flex flex-col items-center">
-      <span className="text-2xl font-extrabold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-syne)' }}>{n}</span>
+      <span className="text-2xl font-extrabold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-titres)' }}>{n}</span>
       <span className="max-w-[6.5rem] text-center text-[0.65rem] leading-tight text-[var(--text-muted)]">{sous}</span>
     </div>
   )
@@ -71,7 +71,7 @@ function Calcul({ systeme, lignes, trames, parLigne, resultat, couleur = ORANGE 
         <span className={op}>×</span>
         <Facteur n={parLigne} sous="échantillons par ligne et par canal" />
         <span className={op}>=</span>
-        <span className="text-2xl font-extrabold" style={{ fontFamily: 'var(--font-syne)', color: couleur }}>{resultat}</span>
+        <span className="text-2xl font-extrabold" style={{ fontFamily: 'var(--font-titres)', color: couleur }}>{resultat}</span>
       </div>
     </div>
   )
@@ -94,7 +94,7 @@ export default function NyquistPage() {
         <Link
           href="/blog"
           className="mb-10 inline-flex items-center gap-1 text-sm transition-opacity duration-200 hover:opacity-70"
-          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-dm-sans)' }}
+          style={{ color: 'var(--accent-blog-ink)', fontFamily: 'var(--font-texte)' }}
         >
           ← Blog
         </Link>
@@ -102,7 +102,7 @@ export default function NyquistPage() {
         <article className="prose-article">
           <h1
             className="text-3xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             Nyquist, le repliement et le mystère du 44,1 kHz
           </h1>
@@ -118,7 +118,7 @@ export default function NyquistPage() {
             </div>
             <div className="mt-3 flex items-center justify-end gap-3">
               <span className="text-sm text-[var(--text-muted)]">Réponse simple</span>
-              <span className="rounded-2xl rounded-tr-sm px-4 py-2 text-xl font-extrabold text-white" style={{ backgroundColor: BLEU, fontFamily: 'var(--font-syne)' }}>
+              <span className="rounded-2xl rounded-tr-sm px-4 py-2 text-xl font-extrabold text-white" style={{ backgroundColor: BLEU, fontFamily: 'var(--font-titres)' }}>
                 24&nbsp;kHz
               </span>
             </div>
@@ -297,7 +297,7 @@ export default function NyquistPage() {
 
           <div className="my-6 grid gap-4 sm:grid-cols-2">
             <Carte>
-              <div className="text-3xl font-extrabold" style={{ fontFamily: 'var(--font-syne)', color: BLEU }}>48 kHz</div>
+              <div className="text-3xl font-extrabold" style={{ fontFamily: 'var(--font-titres)', color: BLEU }}>48 kHz</div>
               <div className="mb-3 text-sm font-semibold text-[var(--text-primary)]">Le monde pro et l&apos;image</div>
               <div className="flex flex-wrap gap-1.5">
                 <Note>Télévision</Note>
@@ -307,7 +307,7 @@ export default function NyquistPage() {
               <div className="mt-3 text-sm text-[var(--text-muted)]">Le format attendu dès que la musique passe sous une vidéo.</div>
             </Carte>
             <Carte>
-              <div className="text-3xl font-extrabold" style={{ fontFamily: 'var(--font-syne)', color: VIOLET }}>44,1 kHz</div>
+              <div className="text-3xl font-extrabold" style={{ fontFamily: 'var(--font-titres)', color: VIOLET }}>44,1 kHz</div>
               <div className="mb-3 text-sm font-semibold text-[var(--text-primary)]">Le CD</div>
               <div className="flex flex-wrap gap-1.5">
                 <Note couleur={VIOLET}>CD</Note>
@@ -500,7 +500,7 @@ export default function NyquistPage() {
           <div className="my-6 grid gap-3 sm:grid-cols-2">
             {resume.map((r) => (
               <div key={r.mot} className="rounded-[14px] border-l-4 bg-[var(--bg-card)] px-4 py-3 shadow-sm" style={{ borderColor: r.couleur }}>
-                <div className="font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-syne)' }}>{r.mot}</div>
+                <div className="font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-titres)' }}>{r.mot}</div>
                 <div className="text-sm text-[var(--text-muted)]">{r.ligne}</div>
               </div>
             ))}

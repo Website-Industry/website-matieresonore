@@ -23,7 +23,8 @@ Le bleu justifie la couleur. Les ondes SVG justifient les formes.
 ## Ambiance et typographie
 
 - Light mode, fond crème chaud
-- Syne pour les titres (display, bold), DM Sans pour le texte (body, léger)
+- Gabarito partout, titres et texte (décision du 26/12/2026 : Syne était trop large). Titres en 700 et 800, texte en 400 et 500, 600 pour insister
+- Passer par `--font-titres` et `--font-texte`, jamais par le nom de la police : elle se change dans `app/layout.tsx` et `app/globals.css`
 - Accueil en deux colonnes égales sur le fond crème, Blog à gauche et Labo à droite ; aucun espace ne doit paraître secondaire
 - En-tête collant sur toutes les pages : marque en cercles concentriques et nom à gauche, liens Blog et Labo à droite soulignés à la couleur de leur type
 

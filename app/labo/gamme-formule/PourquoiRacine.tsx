@@ -8,7 +8,7 @@ import { useLargeur } from './useLargeur'
 const DO4 = hz(DO_REPERE)
 const carte = 'rounded-[20px] border p-[18px]'
 const styleCarte = { background: 'var(--bg-card)', borderColor: 'var(--line)' }
-const syne = { fontFamily: 'var(--font-syne)' }
+const titres = { fontFamily: 'var(--font-titres)' }
 
 function Octave() {
   const [ref, W] = useLargeur<HTMLDivElement>(300)
@@ -20,7 +20,7 @@ function Octave() {
     <div ref={ref}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} className="my-1 mb-2 block w-full" aria-hidden="true">
         <path d={`M${a} ${y}Q${W / 2} ${y - 70} ${b} ${y}`} fill="none" stroke="var(--accent-blue)" strokeWidth="2.5" />
-        <text x={W / 2} y={y - 38} textAnchor="middle" style={syne} fontWeight="800" fontSize="20" fill="var(--accent-blue)">
+        <text x={W / 2} y={y - 38} textAnchor="middle" style={titres} fontWeight="800" fontSize="20" fill="var(--accent-blue)">
           ×2
         </text>
         {([[a, 'Do4', DO4], [b, 'Do5', DO4 * 2]] as const).map(([x, n, f]) => (
@@ -147,7 +147,7 @@ export function PourquoiRacine() {
     <>
       <div className="mt-6 grid grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] gap-4">
         <div className={carte} style={styleCarte}>
-          <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...syne, color: 'var(--accent-blue)' }}>
+          <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...titres, color: 'var(--accent-blue)' }}>
             L&apos;octave
           </span>
           <Octave />
@@ -156,7 +156,7 @@ export function PourquoiRacine() {
           </p>
         </div>
         <div className={carte} style={styleCarte}>
-          <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...syne, color: 'var(--accent-purple)' }}>
+          <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...titres, color: 'var(--accent-purple)' }}>
             Douze pas égaux
           </span>
           <DouzePas />
@@ -165,10 +165,10 @@ export function PourquoiRacine() {
           </p>
         </div>
         <div className={carte} style={styleCarte}>
-          <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...syne, color: 'var(--accent-labo-ink)' }}>
+          <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...titres, color: 'var(--accent-labo-ink)' }}>
             Le nombre
           </span>
-          <div className="my-1 mb-2 flex h-24 flex-col justify-center text-[22px] leading-snug" style={syne}>
+          <div className="my-1 mb-2 flex h-24 flex-col justify-center text-[22px] leading-snug" style={titres}>
             <span>r × r × … × r = 2</span>
             <span>
               r<sup>12</sup> = 2
@@ -183,7 +183,7 @@ export function PourquoiRacine() {
         </div>
       </div>
 
-      <h3 className="mb-3.5 mt-12 text-[22px] font-bold" style={syne}>
+      <h3 className="mb-3.5 mt-12 text-[22px] font-bold" style={titres}>
         Deux façons de voir les mêmes marches
       </h3>
       <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] gap-4">

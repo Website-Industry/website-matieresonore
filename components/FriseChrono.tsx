@@ -26,7 +26,7 @@ export function FriseChrono({
   for (let a = Math.ceil(debut / pas) * pas; a <= fin; a += pas) graduations.push(a)
 
   return (
-    <div className="relative" style={{ fontFamily: 'var(--font-dm-sans)' }}>
+    <div className="relative" style={{ fontFamily: 'var(--font-texte)' }}>
       {/* repères verticaux */}
       <div className="pointer-events-none absolute inset-x-0 bottom-6 top-0">
         {graduations.map((a) => (

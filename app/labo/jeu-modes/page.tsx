@@ -80,7 +80,7 @@ export default function JeuModesPage() {
         <Link
           href="/labo"
           className="mb-10 inline-flex items-center gap-1 text-sm transition-opacity duration-200 hover:opacity-70"
-          style={{ color: 'var(--accent-labo-ink)', fontFamily: 'var(--font-dm-sans)' }}
+          style={{ color: 'var(--accent-labo-ink)', fontFamily: 'var(--font-texte)' }}
         >
           ← Labo
         </Link>
@@ -88,7 +88,7 @@ export default function JeuModesPage() {
         <div className="prose-article">
           <h1
             className="text-3xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             Reconnaître un mode avec deux accords
           </h1>

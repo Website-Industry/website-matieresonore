@@ -372,7 +372,7 @@ export function SerieHarmonique() {
 
       {/* Fiche de l'harmonique choisie */}
       <div className="mt-10 rounded-xl border border-[var(--line)] p-5" aria-live="polite">
-        <h3 className="text-base font-bold" style={{ fontFamily: 'var(--font-syne)' }}>
+        <h3 className="text-base font-bold" style={{ fontFamily: 'var(--font-titres)' }}>
           Harmonique {choisie}
           {choisie === 1 && <span className="font-normal text-[var(--text-muted)]"> · la fondamentale</span>}
         </h3>

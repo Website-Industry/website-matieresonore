@@ -16,6 +16,9 @@
   /* Blocs de code sur fond --bg-dark */
   --code-texte: #e2e8f0;
   --code-commentaire: #8a99ab;
+  /* Polices : une seule famille aujourd'hui, deux rôles pour pouvoir les séparer */
+  --font-titres: var(--font-gabarito);
+  --font-texte: var(--font-gabarito);
 }
 
 @theme inline {
@@ -31,14 +34,14 @@
   --color-accent-labo: var(--accent-labo);
   --color-accent-labo-ink: var(--accent-labo-ink);
   --color-line: var(--line);
-  --font-display: var(--font-syne);
-  --font-body: var(--font-dm-sans);
+  --font-display: var(--font-titres);
+  --font-body: var(--font-texte);
 }
 
 body {
   background-color: var(--bg-base);
   color: var(--text-primary);
-  font-family: var(--font-dm-sans), sans-serif;
+  font-family: var(--font-texte), sans-serif;
 }
 
 /* Styles prose, disponibles pour les pages du Blog */
@@ -50,7 +53,7 @@ body {
 }
 .prose-article p { margin-bottom: 1.5rem; }
 .prose-article h2 {
-  font-family: var(--font-syne);
+  font-family: var(--font-titres);
   font-size: 1.5rem;
   font-weight: 700;
   margin-top: 2.5rem;
@@ -58,7 +61,7 @@ body {
   color: var(--text-primary);
 }
 .prose-article h3 {
-  font-family: var(--font-syne);
+  font-family: var(--font-titres);
   font-size: 1.2rem;
   font-weight: 700;
   margin-top: 2rem;

@@ -41,7 +41,7 @@ export default function RapportSignalBruitPage() {
         <Link
           href="/labo"
           className="mb-10 inline-flex items-center gap-1 text-sm transition-opacity duration-200 hover:opacity-70"
-          style={{ color: 'var(--accent-labo-ink)', fontFamily: 'var(--font-dm-sans)' }}
+          style={{ color: 'var(--accent-labo-ink)', fontFamily: 'var(--font-texte)' }}
         >
           ← Labo
         </Link>
@@ -49,7 +49,7 @@ export default function RapportSignalBruitPage() {
         <div className="prose-article">
           <h1
             className="text-3xl font-extrabold leading-tight tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             Le rapport signal/bruit, à voir et à bidouiller
           </h1>
@@ -64,7 +64,7 @@ export default function RapportSignalBruitPage() {
 
         {/* ── Le contexte ── */}
         <section className="mt-10">
-          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-syne)' }}>
+          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-titres)' }}>
             D&apos;abord, de quoi on parle
           </h2>
 
@@ -140,7 +140,7 @@ export default function RapportSignalBruitPage() {
         {/* ── Partie A ── */}
         <section id="gain-staging" className="mt-16 scroll-mt-24">
           <p className={etiquettePartie}>Partie A</p>
-          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-syne)' }}>
+          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-titres)' }}>
             Le gain staging : enregistrer au bon niveau
           </h2>
           <p className={texte}>
@@ -197,7 +197,7 @@ export default function RapportSignalBruitPage() {
         {/* ── Partie B ── */}
         <section id="quantification" className="mt-16 scroll-mt-24">
           <p className={etiquettePartie}>Partie B</p>
-          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-syne)' }}>
+          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-titres)' }}>
             La quantification : arrondir à des paliers
           </h2>
           <p className={texte}>
@@ -266,7 +266,7 @@ export default function RapportSignalBruitPage() {
 
         {/* ── En résumé ── */}
         <section className="mt-16">
-          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-syne)' }}>
+          <h2 className={titrePartie} style={{ fontFamily: 'var(--font-titres)' }}>
             En résumé
           </h2>
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
@@ -277,7 +277,7 @@ export default function RapportSignalBruitPage() {
               { mot: 'En pratique', ligne: 'En 24 bits, le bruit de quantification passe loin sous le souffle analogique : c’est le niveau d’enregistrement qui compte le plus.', couleur: ORANGE },
             ].map((r) => (
               <div key={r.mot} className="rounded-[14px] border-l-4 bg-[var(--bg-card)] px-4 py-3 shadow-sm" style={{ borderColor: r.couleur }}>
-                <div className="font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-syne)' }}>{r.mot}</div>
+                <div className="font-bold text-[var(--text-primary)]" style={{ fontFamily: 'var(--font-titres)' }}>{r.mot}</div>
                 <div className="text-sm text-[var(--text-muted)]">{r.ligne}</div>
               </div>
             ))}
@@ -293,7 +293,7 @@ export default function RapportSignalBruitPage() {
               className="group rounded-[14px] bg-[var(--bg-card)] p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0"
             >
               <span className="text-xs font-medium text-[var(--accent-labo-ink)]">Labo</span>
-              <span className="mt-1 block font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-blue)]" style={{ fontFamily: 'var(--font-syne)' }}>
+              <span className="mt-1 block font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-blue)]" style={{ fontFamily: 'var(--font-titres)' }}>
                 Le repliement, à voir et à entendre
               </span>
             </Link>
@@ -302,7 +302,7 @@ export default function RapportSignalBruitPage() {
               className="group rounded-[14px] bg-[var(--bg-card)] p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0"
             >
               <span className="text-xs font-medium text-[var(--accent-blog-ink)]">Blog</span>
-              <span className="mt-1 block font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-blue)]" style={{ fontFamily: 'var(--font-syne)' }}>
+              <span className="mt-1 block font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-blue)]" style={{ fontFamily: 'var(--font-titres)' }}>
                 Nyquist, le repliement et le mystère du 44,1 kHz
               </span>
             </Link>

@@ -24,7 +24,7 @@ export default function BlogPage() {
         <div className="mb-12">
           <h1
             className="text-4xl font-extrabold tracking-tight text-[var(--text-primary)] md:text-5xl"
-            style={{ fontFamily: 'var(--font-syne)' }}
+            style={{ fontFamily: 'var(--font-titres)' }}
           >
             Blog
           </h1>
@@ -34,7 +34,7 @@ export default function BlogPage() {
           />
           <p
             className="mt-4 text-[var(--text-muted)]"
-            style={{ fontFamily: 'var(--font-dm-sans)' }}
+            style={{ fontFamily: 'var(--font-texte)' }}
           >
             Avis, réflexions, tutos, analyses : la musique en mots.
           </p>
@@ -42,7 +42,7 @@ export default function BlogPage() {
 
         {/* Grid */}
         {articles.length === 0 ? (
-          <p className="text-[var(--text-muted)]" style={{ fontFamily: 'var(--font-dm-sans)' }}>
+          <p className="text-[var(--text-muted)]" style={{ fontFamily: 'var(--font-texte)' }}>
             Aucun article pour l'instant.
           </p>
         ) : (
@@ -69,19 +69,19 @@ export default function BlogPage() {
 
                 <h2
                   className="mb-2 text-lg font-bold leading-snug text-[var(--text-primary)] transition-colors duration-200 group-hover:text-[var(--accent-blue)]"
-                  style={{ fontFamily: 'var(--font-syne)' }}
+                  style={{ fontFamily: 'var(--font-titres)' }}
                 >
                   {article.titre}
                 </h2>
 
                 <p
                   className="mb-4 flex-1 text-sm leading-relaxed text-[var(--text-muted)]"
-                  style={{ fontFamily: 'var(--font-dm-sans)' }}
+                  style={{ fontFamily: 'var(--font-texte)' }}
                 >
                   {article.extrait}
                 </p>
 
-                <time className="text-xs text-[var(--text-muted)]" style={{ fontFamily: 'var(--font-dm-sans)' }}>
+                <time className="text-xs text-[var(--text-muted)]" style={{ fontFamily: 'var(--font-texte)' }}>
                   {formatDate(article.date)}
                 </time>
               </Link>

@@ -73,7 +73,7 @@ export function ComparateurModes() {
 
       <div
         className="mb-1 text-lg font-bold text-[var(--text-primary)]"
-        style={{ fontFamily: 'var(--font-syne)' }}
+        style={{ fontFamily: 'var(--font-titres)' }}
       >
         {mode.nom}
       </div>
