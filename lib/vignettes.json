@@ -1,217 +1,244 @@
 [
   {
     "slug": "nyquist-et-44-1-khz",
-    "fichier": "nyquist-et-44-1-khz-1.webp",
+    "fichier": "nyquist-et-44-1-khz-une-onde-des-mesures.webp",
     "largeur": 611,
     "hauteur": 560,
+    "id": "une-onde-des-mesures",
     "jouable": false,
     "legende": "Une onde, des mesures"
   },
   {
     "slug": "nyquist-et-44-1-khz",
-    "fichier": "nyquist-et-44-1-khz-2.webp",
+    "fichier": "nyquist-et-44-1-khz-carre-a-24-khz.webp",
     "largeur": 611,
     "hauteur": 312,
+    "id": "carre-a-24-khz",
     "jouable": false,
     "legende": "Un carré à 24 kHz, vu en fréquences"
   },
   {
     "slug": "nyquist-et-44-1-khz",
-    "fichier": "nyquist-et-44-1-khz-3.webp",
+    "fichier": "nyquist-et-44-1-khz-deux-ondes-possibles.webp",
     "largeur": 611,
     "hauteur": 365,
+    "id": "deux-ondes-possibles",
     "jouable": false,
     "legende": "Mêmes points, deux ondes possibles"
   },
   {
     "slug": "nyquist-et-44-1-khz",
-    "fichier": "nyquist-et-44-1-khz-4.webp",
+    "fichier": "nyquist-et-44-1-khz-miroir-de-nyquist.webp",
     "largeur": 611,
     "hauteur": 288,
+    "id": "miroir-de-nyquist",
     "jouable": false,
     "legende": "Un miroir posé sur la fréquence de Nyquist"
   },
   {
     "slug": "nyquist-et-44-1-khz",
-    "fichier": "nyquist-et-44-1-khz-5.webp",
+    "fichier": "nyquist-et-44-1-khz-filtre-du-convertisseur.webp",
     "largeur": 611,
     "hauteur": 368,
+    "id": "filtre-du-convertisseur",
     "jouable": false,
     "legende": "Le filtre d'un convertisseur à 44,1 kHz"
   },
   {
     "slug": "nyquist-et-44-1-khz",
-    "fichier": "nyquist-et-44-1-khz-6.webp",
+    "fichier": "nyquist-et-44-1-khz-pistes-en-biais.webp",
     "largeur": 611,
     "hauteur": 299,
+    "id": "pistes-en-biais",
     "jouable": false,
     "legende": "Des pistes en biais"
   },
   {
     "slug": "nyquist-et-44-1-khz",
-    "fichier": "nyquist-et-44-1-khz-7.webp",
+    "fichier": "nyquist-et-44-1-khz-adaptateur-pcm.webp",
     "largeur": 611,
     "hauteur": 627,
+    "id": "adaptateur-pcm",
     "jouable": false,
     "legende": "L'adaptateur PCM"
   },
   {
     "slug": "accords-m9-m11",
-    "fichier": "accords-m9-m11-1.webp",
+    "fichier": "accords-m9-m11-suite-de-m9.webp",
     "largeur": 611,
     "hauteur": 208,
+    "id": "suite-de-m9",
     "jouable": false,
     "legende": ""
   },
   {
     "slug": "gamme-mineure-naturelle",
-    "fichier": "gamme-mineure-naturelle-1.webp",
+    "fichier": "gamme-mineure-naturelle-intervalles-depuis-la-tonique.webp",
     "largeur": 611,
     "hauteur": 506,
+    "id": "intervalles-depuis-la-tonique",
     "jouable": false,
     "legende": ""
   },
   {
     "slug": "gamme-mineure-naturelle",
-    "fichier": "gamme-mineure-naturelle-2.webp",
+    "fichier": "gamme-mineure-naturelle-comparateur-de-modes.webp",
     "largeur": 611,
     "hauteur": 776,
+    "id": "comparateur-de-modes",
     "jouable": true,
     "legende": "Majeur"
   },
   {
     "slug": "gamme-mineure-naturelle",
-    "fichier": "gamme-mineure-naturelle-3.webp",
+    "fichier": "gamme-mineure-naturelle-deux-departs.webp",
     "largeur": 611,
     "hauteur": 547,
+    "id": "deux-departs",
     "jouable": false,
     "legende": "Mêmes touches blanches, deux départs"
   },
   {
     "slug": "gamme-mineure-naturelle",
-    "fichier": "gamme-mineure-naturelle-4.webp",
+    "fichier": "gamme-mineure-naturelle-do-mineur-naturel.webp",
     "largeur": 611,
     "hauteur": 613,
+    "id": "do-mineur-naturel",
     "jouable": false,
     "legende": "Do mineur naturel"
   },
   {
     "slug": "gamme-mineure-naturelle",
-    "fichier": "gamme-mineure-naturelle-5.webp",
+    "fichier": "gamme-mineure-naturelle-do-phrygien.webp",
     "largeur": 611,
     "hauteur": 611,
+    "id": "do-phrygien",
     "jouable": false,
     "legende": "Do phrygien"
   },
   {
     "slug": "jeu-modes",
-    "fichier": "jeu-modes-1.webp",
+    "fichier": "jeu-modes-gamme-majeure.webp",
     "largeur": 611,
     "hauteur": 576,
+    "id": "gamme-majeure",
     "jouable": false,
     "legende": ""
   },
   {
     "slug": "simulateur-repliement",
-    "fichier": "simulateur-repliement-1.webp",
+    "fichier": "simulateur-repliement-simulateur.webp",
     "largeur": 611,
     "hauteur": 1462,
+    "id": "simulateur",
     "jouable": true,
     "legende": "Fréquence d'échantillonnage"
   },
   {
     "slug": "serie-harmonique",
-    "fichier": "serie-harmonique-1.webp",
+    "fichier": "serie-harmonique-harmoniques.webp",
     "largeur": 611,
     "hauteur": 1626,
+    "id": "harmoniques",
     "jouable": true,
     "legende": "Fondamentale"
   },
   {
     "slug": "transformee-de-fourier",
-    "fichier": "transformee-de-fourier-1.webp",
+    "fichier": "transformee-de-fourier-forme-d-onde.webp",
     "largeur": 611,
     "hauteur": 1246,
+    "id": "forme-d-onde",
     "jouable": true,
     "legende": "Forme d'onde"
   },
   {
     "slug": "intervalles",
-    "fichier": "intervalles-1.webp",
+    "fichier": "intervalles-m2.webp",
     "largeur": 611,
     "hauteur": 1277,
+    "id": "m2",
     "jouable": true,
     "legende": "m2"
   },
   {
     "slug": "rapport-signal-bruit",
-    "fichier": "rapport-signal-bruit-1.webp",
+    "fichier": "rapport-signal-bruit-niveau-d-enregistrement.webp",
     "largeur": 611,
     "hauteur": 1630,
+    "id": "niveau-d-enregistrement",
     "jouable": true,
     "legende": "1. Niveau d’enregistrement (gain du préampli)"
   },
   {
     "slug": "rapport-signal-bruit",
-    "fichier": "rapport-signal-bruit-2.webp",
+    "fichier": "rapport-signal-bruit-resolution-en-bits.webp",
     "largeur": 611,
     "hauteur": 1765,
+    "id": "resolution-en-bits",
     "jouable": true,
     "legende": "Résolution"
   },
   {
     "slug": "amen-break-strudel",
-    "fichier": "amen-break-strudel-1.webp",
+    "fichier": "amen-break-strudel-preambule.webp",
     "largeur": 611,
     "hauteur": 138,
+    "id": "preambule",
     "jouable": false,
     "legende": ""
   },
   {
     "slug": "gamme-formule",
-    "fichier": "gamme-formule-1.webp",
+    "fichier": "gamme-formule-gabarit.webp",
     "largeur": 611,
     "hauteur": 306,
+    "id": "gabarit",
     "jouable": false,
-    "legende": ""
+    "legende": "1 ton"
   },
   {
     "slug": "gamme-formule",
-    "fichier": "gamme-formule-2.webp",
+    "fichier": "gamme-formule-pose-la-n-importe-ou.webp",
     "largeur": 688,
     "hauteur": 1832,
+    "id": "pose-la-n-importe-ou",
     "jouable": true,
     "legende": "Pose-la n'importe où"
   },
   {
     "slug": "gamme-formule",
-    "fichier": "gamme-formule-3.webp",
+    "fichier": "gamme-formule-octave.webp",
     "largeur": 611,
     "hauteur": 362,
+    "id": "octave",
     "jouable": false,
     "legende": "L'octave"
   },
   {
     "slug": "gamme-formule",
-    "fichier": "gamme-formule-4.webp",
+    "fichier": "gamme-formule-douze-pas-egaux.webp",
     "largeur": 611,
     "hauteur": 363,
+    "id": "douze-pas-egaux",
     "jouable": false,
     "legende": "Douze pas égaux"
   },
   {
     "slug": "gamme-formule",
-    "fichier": "gamme-formule-5.webp",
+    "fichier": "gamme-formule-en-hertz.webp",
     "largeur": 611,
     "hauteur": 474,
+    "id": "en-hertz",
     "jouable": false,
     "legende": "En hertz : chaque marche est plus haute que la précédente"
   },
   {
     "slug": "gamme-formule",
-    "fichier": "gamme-formule-6.webp",
+    "fichier": "gamme-formule-pour-l-oreille.webp",
     "largeur": 611,
     "hauteur": 437,
+    "id": "pour-l-oreille",
     "jouable": false,
     "legende": "Pour l'oreille : les 12 marches sont égales"
   }

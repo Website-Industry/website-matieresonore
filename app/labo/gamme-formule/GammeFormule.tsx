@@ -97,7 +97,7 @@ function Gabarit({ gamme }: { gamme: CleGamme }) {
   // Sur écran étroit, les multiplicateurs passent en quinconce pour ne pas se chevaucher
   const etroit = W < 560
   return (
-    <div ref={ref} className="mt-4">
+    <div ref={ref} id="gabarit" data-vignette className="mt-4">
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} className="block w-full" role="img" aria-label="Le motif d'écarts de la gamme">
         <line x1={p} x2={W - p} y1={y} y2={y} stroke="var(--line)" strokeWidth="2" />
         <Arcs x={x} y={y} s={s} couleur="var(--accent-blue)" etiquettes epaisseur={2.5} />
@@ -424,6 +424,8 @@ export function GammeFormule() {
 
       {/* Pose-la n'importe où : bande sombre pleine largeur */}
       <section
+        id="pose-la-n-importe-ou"
+        data-vignette
         className="my-16 ml-[calc(50%-50vw)] w-screen px-6 py-16 md:my-20 md:py-20"
         style={{ background: 'var(--bg-dark)', color: CLAIR }}
       >

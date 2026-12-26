@@ -146,7 +146,7 @@ export function PourquoiRacine() {
   return (
     <>
       <div className="mt-6 grid grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] gap-4">
-        <div className={carte} style={styleCarte}>
+        <div id="octave" data-vignette className={carte} style={styleCarte}>
           <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...titres, color: 'var(--accent-blue)' }}>
             L&apos;octave
           </span>
@@ -155,7 +155,7 @@ export function PourquoiRacine() {
             Monter d&apos;une octave, c&apos;est multiplier la fréquence par 2.
           </p>
         </div>
-        <div className={carte} style={styleCarte}>
+        <div id="douze-pas-egaux" data-vignette className={carte} style={styleCarte}>
           <span className="mb-1.5 inline-block text-[19px] font-extrabold" style={{ ...titres, color: 'var(--accent-purple)' }}>
             Douze pas égaux
           </span>
@@ -187,7 +187,7 @@ export function PourquoiRacine() {
         Deux façons de voir les mêmes marches
       </h3>
       <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] gap-4">
-        <figure className="rounded-[20px] border p-4" style={styleCarte}>
+        <figure id="en-hertz" data-vignette className="rounded-[20px] border p-4" style={styleCarte}>
           <figcaption className="mb-1.5 text-[15px]">
             <b style={{ color: 'var(--accent-purple)' }}>En hertz</b> : chaque marche est plus haute que la précédente
           </figcaption>
@@ -200,7 +200,7 @@ export function PourquoiRacine() {
             label="Les 12 demi-tons en hertz, de plus en plus grands"
           />
         </figure>
-        <figure className="rounded-[20px] border p-4" style={styleCarte}>
+        <figure id="pour-l-oreille" data-vignette className="rounded-[20px] border p-4" style={styleCarte}>
           <figcaption className="mb-1.5 text-[15px]">
             <b style={{ color: 'var(--accent-blue)' }}>Pour l&apos;oreille</b> : les 12 marches sont égales
           </figcaption>

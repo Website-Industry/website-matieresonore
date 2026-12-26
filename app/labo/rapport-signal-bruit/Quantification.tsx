@@ -53,7 +53,7 @@ export function Quantification() {
   const message = MESSAGES[etatResolution(bits)]
 
   return (
-    <div className="mt-6 rounded-2xl bg-[var(--bg-card)] p-5 shadow-sm md:p-8">
+    <div id="resolution-en-bits" data-vignette className="mt-6 rounded-2xl bg-[var(--bg-card)] p-5 shadow-sm md:p-8">
       <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2">
         <label htmlFor="resolution" className="text-sm font-medium">
           Résolution

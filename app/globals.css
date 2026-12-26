@@ -122,6 +122,9 @@ body {
 .code-strudel .tk-fn { color: var(--accent-blue); }
 .code-strudel .tk-com { color: var(--code-commentaire); font-style: italic; }
 
+/* Éléments ouverts depuis le mur : ils s'arrêtent sous l'en-tête collant */
+[data-vignette] { scroll-margin-top: 5.5rem; }
+
 /* Mur de l'accueil : au survol d'une tuile, les autres s'effacent */
 @media (hover: hover) {
   .mur:has(.tuile:hover) .tuile:not(:hover) { opacity: 0.55; }

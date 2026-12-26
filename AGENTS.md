@@ -20,7 +20,7 @@ Le pourquoi éditorial vit hors du dépôt, dans le dossier Drive du projet (voi
 
 - `app/page.tsx` : accueil, le titre puis le mur (`components/Mur.tsx`, ordre des tuiles dans `lib/mur.ts`)
 - `app/blog/page.tsx`, `app/labo/page.tsx` : les deux listes
-- `public/vignettes/` et `lib/vignettes.json` : les images du mur, générées par `npm run vignettes`, jamais modifiées à la main. À relancer dans la même PR quand une page est ajoutée ou qu'un de ses visuels change (mode d'emploi en tête de `scripts/vignettes.mjs`). Sans vignette, une page apparaît sur le mur par son titre
+- `public/vignettes/` et `lib/vignettes.json` : les images du mur, générées par `npm run vignettes`, jamais modifiées à la main. À relancer dans la même PR quand une page est ajoutée ou qu'un de ses visuels change (mode d'emploi en tête de `scripts/vignettes.mjs`). Pour qu'un schéma ou un instrument aille sur le mur, lui donner un `id` et `data-vignette` (ou `vignette="identifiant"` sur une `Carte`) : la tuile ouvre la page à cet endroit Sans vignette, une page apparaît sur le mur par son titre
 - `app/blog/<slug>/page.tsx`, `app/labo/<slug>/page.tsx` : une page TSX par contenu
 - `lib/registre.ts` : registre unique et typé de toutes les pages (slug, type, titre, date, extrait, tags), seule source des listes et des métadonnées
 - Blog et Labo ne se distinguent que sur le plan éditorial. Une page à la fois blog et labo vit sous un seul préfixe et apparaît dans les deux listes

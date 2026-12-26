@@ -51,7 +51,7 @@ export function ComparateurModes() {
   const pas = mode.demiTons.slice(1).map((d, i) => d - mode.demiTons[i])
 
   return (
-    <figure className="my-8 rounded-[14px] bg-[var(--bg-card)] p-5 shadow-sm md:p-6">
+    <figure id="comparateur-de-modes" data-vignette className="my-8 rounded-[14px] bg-[var(--bg-card)] p-5 shadow-sm md:p-6">
       <div role="group" aria-label="Choisir une gamme" className="mb-5 flex flex-wrap gap-2">
         {(Object.keys(MODES) as CleMode[]).map((k) => (
           <button

@@ -20,6 +20,8 @@ function tuilesDe(entree: EntreePage, rang: number): Tuile[] {
     .map((v) => ({
       ...commun,
       cle: v.fichier,
+      // Ouvre la page à l'endroit de l'élément
+      chemin: `${commun.chemin}#${v.id}`,
       jouable: v.jouable,
       image: { src: `/vignettes/${v.fichier}`, largeur: v.largeur, hauteur: v.hauteur, legende: v.legende },
     }))

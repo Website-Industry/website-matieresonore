@@ -86,19 +86,19 @@ function BoutonCopier({ code }: { code: string }) {
 
 /* ── Blocs ─────────────────────────────────────────────────── */
 
-function Code({ code }: { code: string }) {
+function Code({ code, vignette }: { code: string; vignette?: string }) {
   return (
-    <pre className="code-strudel">
+    <pre id={vignette} data-vignette={vignette && ''} className="code-strudel">
       <code>{colorer(code)}</code>
     </pre>
   )
 }
 
 // Bloc de code seul, copiable, sans lien vers Strudel (préambule par exemple)
-export function BlocCode({ code }: { code: string }) {
+export function BlocCode({ code, vignette }: { code: string; vignette?: string }) {
   return (
     <div className="my-6">
-      <Code code={code} />
+      <Code code={code} vignette={vignette} />
       <div className="flex flex-wrap gap-3">
         <BoutonCopier code={code} />
       </div>

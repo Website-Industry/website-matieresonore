@@ -35,7 +35,7 @@ const MODES_MELODIQUE: Mode[] = [
   ['Super Locrien (altéré)', 'C Db Eb Fb Gb Ab Bb', 'Cø7 (C Eb Gb Bb)', 'Dbm (Db Fb Ab)'],
 ]
 
-function TableauModes({ titre, modes }: { titre: string; modes: Mode[] }) {
+function TableauModes({ titre, modes, vignette }: { titre: string; modes: Mode[]; vignette?: string }) {
   return (
     <section className="mt-10">
       <div className="prose-article">
@@ -43,6 +43,8 @@ function TableauModes({ titre, modes }: { titre: string; modes: Mode[] }) {
       </div>
       {/* Seul le tableau défile sur mobile, jamais la page */}
       <div
+        id={vignette}
+        data-vignette={vignette && ''}
         className="overflow-x-auto rounded-xl bg-[var(--bg-card)] shadow-sm"
         role="region"
         aria-label={titre}
@@ -106,7 +108,7 @@ export default function JeuModesPage() {
           <p>Tous les modes sont sur C. Notation : C D E F G A B, b pour bémol, # pour dièse.</p>
         </div>
 
-        <TableauModes titre="Modes de la gamme majeure" modes={MODES_MAJEURE} />
+        <TableauModes titre="Modes de la gamme majeure" modes={MODES_MAJEURE} vignette="gamme-majeure" />
 
         <TableauModes titre="Modes de la gamme mineure harmonique" modes={MODES_HARMONIQUE} />
         <div className="prose-article mt-4">

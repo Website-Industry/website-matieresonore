@@ -67,7 +67,7 @@ export default function AccordsM9M11Page() {
 
           <p>Jouez cette suite, à la main gauche la fondamentale, à la main droite le reste :</p>
 
-          <pre><code>{`Dm9   Ré   Fa  La  Do  Mi
+          <pre id="suite-de-m9" data-vignette><code>{`Dm9   Ré   Fa  La  Do  Mi
 Em9   Mi   Sol Si  Ré  Fa#
 Fm9   Fa   La♭ Do  Mi♭ Sol
 Em9   Mi   Sol Si  Ré  Fa#`}</code></pre>
