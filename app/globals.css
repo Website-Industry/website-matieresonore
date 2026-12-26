@@ -121,3 +121,8 @@ body {
 .code-strudel .tk-num { color: var(--accent-blog); }
 .code-strudel .tk-fn { color: var(--accent-blue); }
 .code-strudel .tk-com { color: var(--code-commentaire); font-style: italic; }
+
+/* Mur de l'accueil : au survol d'une tuile, les autres s'effacent */
+@media (hover: hover) {
+  .mur:has(.tuile:hover) .tuile:not(:hover) { opacity: 0.55; }
+}

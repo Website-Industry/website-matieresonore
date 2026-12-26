@@ -6,7 +6,7 @@ Consignes pour tout agent de code, quel que soit l'outil. `CLAUDE.md` ne fait qu
 
 Blog et labo personnels de Marc Charton, musicien et formateur : théorie, piano, découvertes, réflexions.
 Site public. Lecteur curieux et autonome, débutant ou confirmé, qui veut comprendre en profondeur.
-L'accueil pose l'esprit du lieu et relie le Blog et le Labo, sans être une landing page marketing.
+L'accueil plonge directement dans les contenus : un mur de tous les schémas, instruments et titres, Blog et Labo mélangés. Pas de landing page marketing.
 Le dépôt est la mémoire du projet : rien ne doit dépendre de la mémoire auto ni d'un poste.
 Le pourquoi éditorial vit hors du dépôt, dans le dossier Drive du projet (voir « Où trouver quoi »).
 
@@ -18,8 +18,9 @@ Le pourquoi éditorial vit hors du dépôt, dans le dossier Drive du projet (voi
 
 ## Structure
 
-- `app/page.tsx` : accueil, avec les derniers contenus de chaque espace
+- `app/page.tsx` : accueil, le titre puis le mur (`components/Mur.tsx`, ordre des tuiles dans `lib/mur.ts`)
 - `app/blog/page.tsx`, `app/labo/page.tsx` : les deux listes
+- `public/vignettes/` et `lib/vignettes.json` : les images du mur, générées par `npm run vignettes`, jamais modifiées à la main. À relancer dans la même PR quand une page est ajoutée ou qu'un de ses visuels change (mode d'emploi en tête de `scripts/vignettes.mjs`). Sans vignette, une page apparaît sur le mur par son titre
 - `app/blog/<slug>/page.tsx`, `app/labo/<slug>/page.tsx` : une page TSX par contenu
 - `lib/registre.ts` : registre unique et typé de toutes les pages (slug, type, titre, date, extrait, tags), seule source des listes et des métadonnées
 - Blog et Labo ne se distinguent que sur le plan éditorial. Une page à la fois blog et labo vit sous un seul préfixe et apparaît dans les deux listes
